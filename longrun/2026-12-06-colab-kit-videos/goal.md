@@ -4,13 +4,13 @@
 - **Tetos:** compute units do Colab: poucas por caso (só os 3 testes); nenhuma API sem OK; HeyGen só pelo estúdio.
 
 ## Resultado
-Kit `inematds/google-free` (guia PT/EN/ES + PLAYBOOK + scripts dos 3 casos testados no Colab) publicado e no portal; explicativo 16:9 no lives1 e 2 shorts ~30 s (lives7, lives1) publicados; tópicos no INEMA.GOOGLE e INEMA.AGENTES. Pedido: ~/projetos/output/explica-nOk4XbwZvwE/PEDIDO.md.
+Kit `linnoff88-dev/google-free` (guia PT/EN/ES + PLAYBOOK + scripts dos 3 casos testados no Colab) publicado e no portal; explicativo 16:9 no lives1 e 2 shorts ~30 s (lives7, lives1) publicados; tópicos no ARCKHÉ AI.GOOGLE e ARCKHÉ AI.AGENTES. Pedido: ~/projetos/output/explica-nOk4XbwZvwE/PEDIDO.md.
 
 ## Critérios de pronto (verificáveis)
 **Função**
 - [ ] `git -C ~/projetos/google-free ls-remote origin main` → hash igual ao `git rev-parse HEAD` local
-- [ ] `curl -s -o /dev/null -w '%{http_code}' https://inematds.github.io/google-free/guia/` → 200 (idem `/guia/en/` e `/guia/es/`)
-- [ ] `ls ~/projetos/google-free/{PLAYBOOK.md,README.md,casos/}` → existem; README tem "O processo, do início ao fim"
+- [ ] `curl -s -o /dev/null -w '%{http_code}' https://linnoff88-dev.github.io/arckhe-google-free/guia/` → 200 (idem `/guia/en/` e `/guia/es/`)
+- [ ] `ls ~/projetos/arckhe-google-free/{PLAYBOOK.md,README.md,casos/}` → existem; README tem "O processo, do início ao fim"
 - [ ] `ls ~/projetos/output/explica-nOk4XbwZvwE/provas/` → ≥ 3 prints reais (um por caso) rodados no Colab da conta do plano
 - [ ] `grep -c google-free ~/projetos/portal/src/data/*.ts` → ≥ 1, e os 3 vídeos no quadro de vídeos
 - [ ] link do YouTube do 16:9 (lives1) e dos 2 shorts gravados em ~/projetos/output/explica-nOk4XbwZvwE*/PUBLICADO.md

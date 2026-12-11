@@ -2,16 +2,17 @@
 <!-- Guia (EN) do kit google-free. Versões: en/ e es/. Números: #prova e README (testes de 07/12/2026). -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your plan already has a GPU: the Colab in your Google AI plan, used by your agent</title>
-<meta name="description" content="Free INEMA kit. The Google AI plan includes Colab units every month. Your agent uses that GPU to run a private open AI model, a Blender render and a batch transcription, at no extra cost.">
+<meta name="description" content="Free ARCKHÉ AI kit. The Google AI plan includes Colab units every month. Your agent uses that GPU to run a private open AI model, a Blender render and a batch transcription, at no extra cost.">
 <meta property="og:title" content="Seu plano já tem GPU — google-free">
-<meta property="og:description" content="Your plan already has a GPU. Your agent uses it for you. At no extra cost. Free kit at inema.club, right on the internet.">
-<meta property="og:image" content="https://inematds.github.io/google-free/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/google-free/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/google-free/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/google-free/guia/es/">
+<meta property="og:description" content="Your plan already has a GPU. Your agent uses it for you. At no extra cost. Free kit at arckhe, right on the internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-google-free/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-google-free/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-google-free/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-google-free/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,19 +20,19 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -53,7 +54,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -62,11 +63,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -159,7 +160,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -196,7 +197,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(1.7rem,3.6vw,2.5rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -278,12 +279,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -356,9 +357,7 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-google-free" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections">
     <a href="#jeitos">3 cases</a><a href="#importantes">Key questions</a><a href="#comecar">Hands-on</a><a href="#prova">Measured</a>
@@ -493,7 +492,7 @@
       <p>The program installs Ollama (a program that runs open AI models) on the Colab machine, downloads the 14-billion-parameter Qwen (an open model from Alibaba; the bigger the number, the more capable and the heavier) and chats with it there. The model is open: anyone can download and run it, with no per-use fees. Speed is measured in tokens, the word pieces the model writes at a time. If your agent asks the questions for you, it sees the text; to keep the chat yours only, talk to the model directly in Colab.</p>
       <p class="analogia"><b>In everyday terms:</b> instead of calling a call center, you rent a room with a specialist just for you, for as long as you need. What you discuss stays in the room.</p>
       <ul class="chips"><li>T4: 17.7 tokens per second</li><li>uses 9.2 GB of the card</li><li>download: ~2 min</li></ul>
-      <p class="origem">Program in the kit: <a href="https://github.com/inematds/google-free/blob/main/casos/caso1_modelo_aberto.py" target="_blank" rel="noopener">caso1_modelo_aberto.py</a>.</p>
+      <p class="origem">Program in the kit: <a href="https://github.com/linnoff88-dev/arckhe-google-free/blob/main/casos/caso1_modelo_aberto.py" target="_blank" rel="noopener">caso1_modelo_aberto.py</a>.</p>
       </div>
     </article>
     <article class="jeito-l">
@@ -521,7 +520,7 @@
       <p>The program downloads Blender on the Colab machine, builds a coffee shop by code (room, counter, tables and cups) with the camera moving through, and renders each frame on the card. At the end, it puts everything together into a video. For your project, the AI swaps the sample scene for your file.</p>
       <p class="analogia"><b>In everyday terms:</b> sending a large banner to a print shop instead of using your home printer. You send the file and pick it up ready.</p>
       <ul class="chips"><li>T4: 21.3 s per frame (64 samples)</li><li>L4: 3.9 s per frame (32 samples)</li><li>720p</li></ul>
-      <p class="origem">Program in the kit: <a href="https://github.com/inematds/google-free/blob/main/casos/caso2_blender.py" target="_blank" rel="noopener">caso2_blender.py</a>. Samples are how many times light is calculated per point: more samples, less grain and more time.</p>
+      <p class="origem">Program in the kit: <a href="https://github.com/linnoff88-dev/arckhe-google-free/blob/main/casos/caso2_blender.py" target="_blank" rel="noopener">caso2_blender.py</a>. Samples are how many times light is calculated per point: more samples, less grain and more time.</p>
       </div>
     </article>
     <article class="jeito-l">
@@ -549,7 +548,7 @@
       <p>The program uses Whisper large-v3, an open transcription model, on Colab's card. It reads every audio and video file in a folder and writes a subtitle for each one in another folder. Without files of your own, it creates three test clips so you can see it working.</p>
       <p class="analogia"><b>In everyday terms:</b> leaving a stack of tapes with a fast typist and picking up the transcripts in a box, one per tape.</p>
       <ul class="chips"><li>L4: 16.8 s of speech in 2.7 s</li><li>model loads in 3.5 s</li><li>.srt subtitle</li></ul>
-      <p class="origem">Program in the kit: <a href="https://github.com/inematds/google-free/blob/main/casos/caso3_transcrever.py" target="_blank" rel="noopener">caso3_transcrever.py</a>. An .srt subtitle is the format YouTube and video editors read.</p>
+      <p class="origem">Program in the kit: <a href="https://github.com/linnoff88-dev/arckhe-google-free/blob/main/casos/caso3_transcrever.py" target="_blank" rel="noopener">caso3_transcrever.py</a>. An .srt subtitle is the format YouTube and video editors read.</p>
       </div>
     </article>
   </div>
@@ -649,14 +648,14 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the prompt</span></button>
     </div>
-<pre id="pedidoTxt">Read the repository https://github.com/inematds/google-free (the README and the casos folder). Then ask me which heavy job I want to run on the Google Colab GPU (open AI model, Blender render, transcribing a folder of audio files, or something else) and explain in plain language what will happen and roughly how many of my plan's units it should use. Don't install or change anything before I say yes. Once I say yes: set up Google's official Colab MCP (github.com/googlecolab/colab-mcp) in this agent, ask me to open a Colab notebook with a GPU in my browser, run the chosen case using the kit's programs, adapt it to my files, save the result somewhere I won't lose it (download or Google Drive), and remind me to shut down the runtime at the end.</pre>
+<pre id="pedidoTxt">Read the repository https://github.com/linnoff88-dev/arckhe-google-free (the README and the casos folder). Then ask me which heavy job I want to run on the Google Colab GPU (open AI model, Blender render, transcribing a folder of audio files, or something else) and explain in plain language what will happen and roughly how many of my plan's units it should use. Don't install or change anything before I say yes. Once I say yes: set up Google's official Colab MCP (github.com/googlecolab/colab-mcp) in this agent, ask me to open a Colab notebook with a GPU in my browser, run the chosen case using the kit's programs, adapt it to my files, save the result somewhere I won't lose it (download or Google Drive), and remind me to shut down the runtime at the end.</pre>
   </div>
   <p class="mut">In our tests, Claude operated Colab through the browser. Registering the connector in Claude Code was verified; a full session through the connector hasn't been recorded yet.</p>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Want to try without an agent?</h3><p class="mut">Each case runs directly in Colab by pasting one line into a cell. The line for each one is in the <a href="https://github.com/inematds/google-free#readme" target="_blank" rel="noopener">README</a>.</p></div>
-    <div class="bloco"><h3>Where to download?</h3><p class="mut">There's no installer: they're three small programs that run on Colab. They're in the repository <a href="https://github.com/inematds/google-free" target="_blank" rel="noopener">github.com/inematds/google-free</a>.</p></div>
-    <div class="bloco"><h3>Technical details?</h3><p class="mut">How to set up the connector, the commands, the numbers from each test and the errors we fixed are in the <a href="https://github.com/inematds/google-free#readme" target="_blank" rel="noopener">README</a> and the <a href="https://github.com/inematds/google-free/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a> (build from scratch).</p></div>
+    <div class="bloco"><h3>Want to try without an agent?</h3><p class="mut">Each case runs directly in Colab by pasting one line into a cell. The line for each one is in the <a href="https://github.com/linnoff88-dev/arckhe-google-free#readme" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Where to download?</h3><p class="mut">There's no installer: they're three small programs that run on Colab. They're in the repository <a href="https://github.com/linnoff88-dev/arckhe-google-free" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-google-free</a>.</p></div>
+    <div class="bloco"><h3>Technical details?</h3><p class="mut">How to set up the connector, the commands, the numbers from each test and the errors we fixed are in the <a href="https://github.com/linnoff88-dev/arckhe-google-free#readme" target="_blank" rel="noopener">README</a> and the <a href="https://github.com/linnoff88-dev/arckhe-google-free/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a> (build from scratch).</p></div>
   </div>
 </div></div></section>
 
@@ -706,7 +705,7 @@
 <!-- ========== CLOSING ========== -->
 <section class="fecho"><div class="wrap">
   <h2>What about you: what would you run on a GPU that's already paid for?</h2>
-  <p>Come share and check out other free kits at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, right on the web.</p>
+  <p>Come share and check out other free kits at <a href="https://linnoff88-dev.github.io/arckhe-google-free" target="_blank" rel="noopener">arckhe</a>, right on the web.</p>
   <div class="cta"><a class="btn" href="#comecar">Go to the prompt</a></div>
 </div></section>
 
@@ -714,9 +713,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>google-free · your plan's GPU · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/google-free" target="_blank" rel="noopener">GitHub</a>
+    <span>google-free · your plan's GPU · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-google-free" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-google-free" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

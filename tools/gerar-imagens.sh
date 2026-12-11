@@ -3,7 +3,7 @@
 R=~/projetos/google-free; G=~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh; L=$R/guia/assets/gerar.log
 : > $L
 SIDES="uma placa de vídeo (GPU) brilhante flutuando sobre uma nuvem, ligada por um feixe de luz a um notebook aberto com um terminal; luz de estúdio com contraluz, azul e verde vivos, sem logotipos"
-node ~/.claude/skills/capa-inema/assets/gerar-capa.cjs --repo $R --title "Seu plano já tem GPU" --cat "Agentes" --save-raw $R/guia/assets/hero.png --gerador auto >>$L 2>&1 &
+node ~/.claude/skills/capa-arckhe/assets/gerar-capa.cjs --repo $R --title "Seu plano já tem GPU" --cat "Agentes" --save-raw $R/guia/assets/hero.png --gerador auto >>$L 2>&1 &
 b(){ bash $G --repo $R "$@" --sides "$SIDES" >>$L 2>&1; }
 b --title "SEU PLANO JÁ TEM GPU" --destaque "GPU" --sub "O Colab do plano Google AI, usado pelo seu agente" --line "Modelo aberto, Blender e transcrição na GPU do Google, sem pagar a mais" --tiles "O que vem no plano,Como o agente usa,Modelo aberto privado,Render do Blender,Transcrição em lote,Quanto gastou" &
 b --title "SEU PLANO JÁ TEM GPU" --destaque "GPU" --sub "O Colab do plano Google AI, usado pelo seu agente: modelo aberto, render e transcrição" --line "Sem pagar a mais" --tiles "O que vem no plano,Como o agente usa,Modelo aberto privado,Render do Blender,Transcrição em lote,Quanto gastou" --estilo grade --saida banner-grade &

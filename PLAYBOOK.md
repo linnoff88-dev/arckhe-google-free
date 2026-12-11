@@ -1,6 +1,6 @@
 # PLAYBOOK — da pasta vazia ao agente usando a GPU do Colab
 
-**🇧🇷 Português** · [README](README.md) · [Guia](https://inematds.github.io/google-free/guia/)
+**🇧🇷 Português** · [README](README.md) · [Guia](https://linnoff88-dev.github.io/arckhe-google-free/guia/)
 
 ## 1. O que você vai construir
 
@@ -58,7 +58,7 @@ google-free/
 ### Passo 1 — Pegar o kit
 🧠 você
 ```bash
-git clone https://github.com/inematds/google-free ~/projetos/google-free
+git clone https://github.com/linnoff88-dev/arckhe-google-free ~/projetos/google-free
 cd ~/projetos/google-free
 ```
 Conferência: `ls casos` → `caso1_modelo_aberto.py  caso2_blender.py  caso3_transcrever.py`
@@ -111,7 +111,7 @@ Conferência: o canto superior direito mostra **Conectado** e o nome da placa.
 Use a ferramenta do Colab MCP para abrir a conexão com o caderno do Colab que está aberto no meu navegador.
 Numa célula nova, rode: !nvidia-smi --query-gpu=name,memory.total --format=csv
 Depois rode o caso escolhido numa célula, com a linha:
-!wget -q -O caso.py https://raw.githubusercontent.com/inematds/google-free/main/casos/<ARQUIVO> && python caso.py
+!wget -q -O caso.py https://raw.githubusercontent.com/linnoff88-dev/arckhe-google-free/main/casos/<ARQUIVO> && python caso.py
 Leia a última linha (um JSON) e me diga o resultado em linguagem simples. Antes de terminar, baixe o resultado
 (ou salve no meu Google Drive) e me lembre de desligar o ambiente.
 ```

@@ -1,6 +1,6 @@
 # google-free — the Colab GPU that already comes with your plan, used by your agent
 
-[![Your plan already has a GPU](guia/assets/banner-en.jpg)](https://inematds.github.io/google-free/guia/en/)
+[![Your plan already has a GPU](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-google-free/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 Google AI plan subscribers (AI Pro or Ultra) get Google Colab units every month to use a cloud GPU (graphics card) at no extra cost. Colab also has a free tier, with limits. This kit connects your AI agent (Claude Code or Gemini CLI) to Colab through Google's official connector and includes three tested heavy workloads: a private open AI model, a Blender render and a batch transcription. You need a Google account and an open Colab tab; you don't need to code.
 
-- 📖 **Guide (landing + getting started):** https://inematds.github.io/google-free/guia/en/
+- 📖 **Guide (landing + getting started):** https://linnoff88-dev.github.io/arckhe-google-free/guia/en/
 - 🛠️ **Build from scratch (playbook):** [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)
 - 🎬 Video: in production.
 
@@ -17,7 +17,7 @@ Google AI plan subscribers (AI Pro or Ultra) get Google Colab units every month 
 Open Claude Code or Gemini CLI in a folder and paste:
 
 ```text
-Read the repository https://github.com/inematds/google-free (the README and the casos folder). Then ask me which heavy workload I want to run on the Google Colab GPU (open AI model, Blender render, transcription of a folder of audio files, or something else) and explain in plain language what will happen and roughly how many of my plan's units it should use. Don't install or change anything before I say yes. Once I say yes: set up Google's official Colab MCP (github.com/googlecolab/colab-mcp) in this agent, ask me to open a Colab notebook with a GPU in the browser, run the chosen case using the kit's programs, adapt it to my files, save the result somewhere I won't lose it (download or Google Drive) and remind me to shut down the runtime at the end.
+Read the repository https://github.com/linnoff88-dev/arckhe-google-free (the README and the casos folder). Then ask me which heavy workload I want to run on the Google Colab GPU (open AI model, Blender render, transcription of a folder of audio files, or something else) and explain in plain language what will happen and roughly how many of my plan's units it should use. Don't install or change anything before I say yes. Once I say yes: set up Google's official Colab MCP (github.com/googlecolab/colab-mcp) in this agent, ask me to open a Colab notebook with a GPU in the browser, run the chosen case using the kit's programs, adapt it to my files, save the result somewhere I won't lose it (download or Google Drive) and remind me to shut down the runtime at the end.
 ```
 
 ## The three cases (measured on Dec 7, 2026, Colab Pro account)
@@ -36,7 +36,7 @@ Read the repository https://github.com/inematds/google-free (the README and the 
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Get the kit | `git clone https://github.com/inematds/google-free` | 🧠 you |
+| 1 | Get the kit | `git clone https://github.com/linnoff88-dev/arckhe-google-free` | 🧠 you |
 | 2 | Check the programs | `bash tools/conferir.sh` → `conferir: ok` | ⚙️ script |
 | 3 | Connect the connector to the agent | `claude mcp add --scope project colab-mcp -- uvx git+https://github.com/googlecolab/colab-mcp` | 🧠 you |
 | 4 | Open Colab with a GPU | Runtime → Change runtime type → GPU (T4/L4) | 🧠 you |
@@ -60,7 +60,7 @@ The connector runs on your computer, opens a local WebSocket that only accepts C
 **Run a case directly in Colab, without an agent** (one cell):
 
 ```
-!wget -q -O caso.py https://raw.githubusercontent.com/inematds/google-free/main/casos/caso1_modelo_aberto.py && python caso.py
+!wget -q -O caso.py https://raw.githubusercontent.com/linnoff88-dev/arckhe-google-free/main/casos/caso1_modelo_aberto.py && python caso.py
 ```
 
 Arguments: `caso3 [entrada=/content/entrada] [saida=/content/prontos] [modelo=large-v3]` · `caso2 [quadros=48] [amostras=64]` · `caso1 [modelo=qwen2.5:14b]`. Each case prints a JSON with the result on its last line.

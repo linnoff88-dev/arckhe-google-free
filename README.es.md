@@ -1,6 +1,6 @@
 # google-free: la GPU de Colab que ya viene en tu plan, usada por tu agente
 
-[![Tu plan ya tiene GPU](guia/assets/banner-es.jpg)](https://inematds.github.io/google-free/guia/es/)
+[![Tu plan ya tiene GPU](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-google-free/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 Quien tiene el plan Google AI (AI Pro o Ultra) recibe cada mes unidades de Google Colab para usar una GPU (tarjeta gráfica) en la nube, sin pagar nada extra. Colab también tiene un nivel gratuito, con límites. Este kit conecta tu agente de IA (Claude Code o Gemini CLI) a Colab mediante el conector oficial de Google e incluye tres trabajos pesados probados: un modelo de IA abierto y privado, un render de Blender y una transcripción por lotes. Necesitas la cuenta de Google y una pestaña de Colab abierta; no necesitas programar.
 
-- 📖 **Guía (landing + cómo empezar):** https://inematds.github.io/google-free/guia/es/
+- 📖 **Guía (landing + cómo empezar):** https://linnoff88-dev.github.io/arckhe-google-free/guia/es/
 - 🛠️ **Construir desde cero (playbook):** [PLAYBOOK.md](PLAYBOOK.md) (en portugués)
 - 🎬 Video: en producción.
 
@@ -17,7 +17,7 @@ Quien tiene el plan Google AI (AI Pro o Ultra) recibe cada mes unidades de Googl
 Abre Claude Code o Gemini CLI en una carpeta y pega:
 
 ```text
-Lee el repositorio https://github.com/inematds/google-free (el README y la carpeta casos). Después pregúntame qué trabajo pesado quiero ejecutar en la GPU de Google Colab (modelo de IA abierto, render de Blender, transcripción de una carpeta de audios u otro) y explícame en lenguaje sencillo qué va a pasar y cuántas de las unidades de mi plan debería gastar. No instales ni cambies nada antes de que yo diga que sí. Con mi sí: configura el Colab MCP oficial de Google (github.com/googlecolab/colab-mcp) en este agente, pídeme que abra un cuaderno de Colab con GPU en el navegador, ejecuta el caso elegido a partir de los programas del kit, adáptalo a mis archivos, guarda el resultado donde no lo pierda (descargar o Google Drive) y recuérdame apagar el entorno al final.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-google-free (el README y la carpeta casos). Después pregúntame qué trabajo pesado quiero ejecutar en la GPU de Google Colab (modelo de IA abierto, render de Blender, transcripción de una carpeta de audios u otro) y explícame en lenguaje sencillo qué va a pasar y cuántas de las unidades de mi plan debería gastar. No instales ni cambies nada antes de que yo diga que sí. Con mi sí: configura el Colab MCP oficial de Google (github.com/googlecolab/colab-mcp) en este agente, pídeme que abra un cuaderno de Colab con GPU en el navegador, ejecuta el caso elegido a partir de los programas del kit, adáptalo a mis archivos, guarda el resultado donde no lo pierda (descargar o Google Drive) y recuérdame apagar el entorno al final.
 ```
 
 ## Los tres casos (medidos el 07/12/2026, cuenta Colab Pro)
@@ -36,7 +36,7 @@ Lee el repositorio https://github.com/inematds/google-free (el README y la carpe
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Obtener el kit | `git clone https://github.com/inematds/google-free` | 🧠 tú |
+| 1 | Obtener el kit | `git clone https://github.com/linnoff88-dev/arckhe-google-free` | 🧠 tú |
 | 2 | Comprobar los programas | `bash tools/conferir.sh` → `conferir: ok` | ⚙️ script |
 | 3 | Conectar el conector al agente | `claude mcp add --scope project colab-mcp -- uvx git+https://github.com/googlecolab/colab-mcp` | 🧠 tú |
 | 4 | Abrir Colab con GPU | Entorno de ejecución → Cambiar tipo de entorno de ejecución → GPU (T4/L4) | 🧠 tú |
@@ -60,7 +60,7 @@ El conector se ejecuta en tu computadora, abre un WebSocket local que solo acept
 **Ejecutar un caso directamente en Colab, sin agente** (una celda):
 
 ```
-!wget -q -O caso.py https://raw.githubusercontent.com/inematds/google-free/main/casos/caso1_modelo_aberto.py && python caso.py
+!wget -q -O caso.py https://raw.githubusercontent.com/linnoff88-dev/arckhe-google-free/main/casos/caso1_modelo_aberto.py && python caso.py
 ```
 
 Argumentos: `caso3 [entrada=/content/entrada] [saida=/content/prontos] [modelo=large-v3]` · `caso2 [quadros=48] [amostras=64]` · `caso1 [modelo=qwen2.5:14b]`. Cada caso imprime, en la última línea, un JSON con el resultado.

@@ -2,9 +2,7 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-google-free" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#jeitos">3 casos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#video">Vídeos</a><a href="#prova">Medido</a>
@@ -25,7 +23,7 @@
     </h1>
     <p class="lead">Quem assina o plano Google AI recebe todo mês unidades do Google Colab para usar uma placa de vídeo na nuvem, e quase ninguém usa. Este kit liga o seu agente de IA ao Colab e traz três trabalhos pesados prontos: um modelo de IA aberto e privado, um render do Blender e uma transcrição em lote.</p>
   </div>
-  <figure class="f2"><img src="assets/banner.jpg" alt="Seu plano já tem GPU: o Colab do plano Google AI usado pelo seu agente" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../capa/capa.png" alt="Seu plano já tem GPU: o Colab do plano Google AI usado pelo seu agente" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Copiar o pedido e começar
@@ -78,7 +76,7 @@
 
 <!-- ========== COMO FUNCIONA ========== -->
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="assets/banner-grade.jpg" alt="O que vem no plano, como o agente usa e os três casos" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="assets/../capa/capa.png" alt="O que vem no plano, como o agente usa e os três casos" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">Como funciona</p>
   <h2>Como o seu agente usa o Colab, em 4 passos</h2>
@@ -139,7 +137,7 @@
       <p>O programa instala o Ollama (um programa que roda modelos de IA abertos) na máquina do Colab, baixa o Qwen de 14 bilhões de parâmetros e conversa com ele ali. O modelo é aberto: qualquer um baixa e roda, sem pagar por uso.</p>
       <p class="analogia"><b>Como no dia a dia:</b> em vez de ligar para uma central de atendimento, você aluga uma sala com um especialista só para você, pelo tempo que precisar. O que vocês falam fica na sala.</p>
       <ul class="chips"><li>T4: 17,7 tokens por segundo</li><li>ocupa 9,2 GB da placa</li><li>download: ~2 min</li></ul>
-      <p class="origem">Programa no kit: <a href="https://github.com/inematds/google-free/blob/main/casos/caso3_modelo_aberto.py" target="_blank" rel="noopener">caso3_modelo_aberto.py</a>. Token é o pedaço de palavra que o modelo escreve de cada vez.</p>
+      <p class="origem">Programa no kit: <a href="https://github.com/linnoff88-dev/arckhe-google-free/blob/main/casos/caso3_modelo_aberto.py" target="_blank" rel="noopener">caso3_modelo_aberto.py</a>. Token é o pedaço de palavra que o modelo escreve de cada vez.</p>
       </div>
     </article>
     <article class="jeito-l">
@@ -167,7 +165,7 @@
       <p>O programa baixa o Blender na máquina do Colab, monta por código uma cafeteria (sala, balcão, mesas e xícaras) com a câmera passando, e renderiza cada quadro na placa. No fim, junta tudo num vídeo. Para o seu projeto, a IA troca a cena de exemplo pelo seu arquivo.</p>
       <p class="analogia"><b>Como no dia a dia:</b> mandar imprimir um banner grande numa gráfica em vez de usar a impressora de casa. Você manda o arquivo e busca pronto.</p>
       <ul class="chips"><li>T4: 21,3 s por quadro (64 amostras)</li><li>L4: 3,9 s por quadro (32 amostras)</li><li>720p</li></ul>
-      <p class="origem">Programa no kit: <a href="https://github.com/inematds/google-free/blob/main/casos/caso2_blender.py" target="_blank" rel="noopener">caso2_blender.py</a>. Amostras são quantas vezes a luz é calculada por ponto: mais amostras, menos granulado e mais tempo.</p>
+      <p class="origem">Programa no kit: <a href="https://github.com/linnoff88-dev/arckhe-google-free/blob/main/casos/caso2_blender.py" target="_blank" rel="noopener">caso2_blender.py</a>. Amostras são quantas vezes a luz é calculada por ponto: mais amostras, menos granulado e mais tempo.</p>
       </div>
     </article>
     <article class="jeito-l">
@@ -195,7 +193,7 @@
       <p>O programa usa o Whisper large-v3, um modelo aberto de transcrição, na placa do Colab. Ele lê todos os áudios e vídeos de uma pasta e grava uma legenda para cada um em outra pasta. Sem arquivo seu, ele cria três falas de teste para você ver funcionando.</p>
       <p class="analogia"><b>Como no dia a dia:</b> deixar uma pilha de fitas com um digitador rápido e buscar as transcrições numa caixa, uma por fita.</p>
       <ul class="chips"><li>L4: 16,8 s de fala em 2,7 s</li><li>modelo carrega em 3,5 s</li><li>legenda .srt</li></ul>
-      <p class="origem">Programa no kit: <a href="https://github.com/inematds/google-free/blob/main/casos/caso1_transcrever.py" target="_blank" rel="noopener">caso1_transcrever.py</a>. Legenda .srt é o formato que o YouTube e os editores de vídeo leem.</p>
+      <p class="origem">Programa no kit: <a href="https://github.com/linnoff88-dev/arckhe-google-free/blob/main/casos/caso1_transcrever.py" target="_blank" rel="noopener">caso1_transcrever.py</a>. Legenda .srt é o formato que o YouTube e os editores de vídeo leem.</p>
       </div>
     </article>
   </div>
@@ -295,13 +293,13 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/google-free (o README e a pasta casos). Depois me pergunte qual trabalho pesado eu quero rodar na GPU do Google Colab (modelo de IA aberto, render do Blender, transcrição de uma pasta de áudios ou outro) e me explique em linguagem simples o que vai acontecer e quanto das minhas unidades do plano isso deve gastar. Não instale nem mude nada antes do meu sim. Com o meu sim: configure o Colab MCP oficial do Google (github.com/googlecolab/colab-mcp) neste agente, me peça para abrir um caderno do Colab com GPU no navegador, rode o caso escolhido a partir dos programas do kit, adapte para os meus arquivos, salve o resultado onde eu não perca (baixar ou Google Drive) e me lembre de desligar o ambiente no fim.</pre>
+<pre id="pedidoTxt">Leia o repositório https://github.com/linnoff88-dev/arckhe-google-free (o README e a pasta casos). Depois me pergunte qual trabalho pesado eu quero rodar na GPU do Google Colab (modelo de IA aberto, render do Blender, transcrição de uma pasta de áudios ou outro) e me explique em linguagem simples o que vai acontecer e quanto das minhas unidades do plano isso deve gastar. Não instale nem mude nada antes do meu sim. Com o meu sim: configure o Colab MCP oficial do Google (github.com/googlecolab/colab-mcp) neste agente, me peça para abrir um caderno do Colab com GPU no navegador, rode o caso escolhido a partir dos programas do kit, adapte para os meus arquivos, salve o resultado onde eu não perca (baixar ou Google Drive) e me lembre de desligar o ambiente no fim.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Quer testar sem agente?</h3><p class="mut">Cada caso roda direto no Colab, colando uma linha numa célula. A linha de cada um está no <a href="https://github.com/inematds/google-free#readme" target="_blank" rel="noopener">README</a>.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: são três programas pequenos que rodam no Colab. Estão no repositório <a href="https://github.com/inematds/google-free" target="_blank" rel="noopener">github.com/inematds/google-free</a>.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Como ligar o conector, os comandos, os números de cada teste e os erros que corrigimos estão no <a href="https://github.com/inematds/google-free#readme" target="_blank" rel="noopener">README</a> e no <a href="https://github.com/inematds/google-free/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a> (construir do zero).</p></div>
+    <div class="bloco"><h3>Quer testar sem agente?</h3><p class="mut">Cada caso roda direto no Colab, colando uma linha numa célula. A linha de cada um está no <a href="https://github.com/linnoff88-dev/arckhe-google-free#readme" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: são três programas pequenos que rodam no Colab. Estão no repositório <a href="https://github.com/linnoff88-dev/arckhe-google-free" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-google-free</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Como ligar o conector, os comandos, os números de cada teste e os erros que corrigimos estão no <a href="https://github.com/linnoff88-dev/arckhe-google-free#readme" target="_blank" rel="noopener">README</a> e no <a href="https://github.com/linnoff88-dev/arckhe-google-free/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a> (construir do zero).</p></div>
   </div>
 </div></div></section>
 
@@ -343,7 +341,7 @@
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>E você: o que colocaria para rodar numa GPU que já está paga?</h2>
-  <p>Venha contar e ver outros kits grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>Venha contar e ver outros kits grátis no <a href="https://linnoff88-dev.github.io/arckhe-google-free" target="_blank" rel="noopener">arckhe</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
 </div></section>
 
@@ -351,9 +349,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>google-free · a GPU do seu plano · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/google-free" target="_blank" rel="noopener">GitHub</a>
+    <span>google-free · a GPU do seu plano · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-google-free" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-google-free" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
